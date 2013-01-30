@@ -1,1 +1,2 @@
-Welcome to the twbot2.rb wiki!
+-   [[twbot2.rb README(English)]] - Under construction
+-   twbot2.rb README(日本語) - 準備中
