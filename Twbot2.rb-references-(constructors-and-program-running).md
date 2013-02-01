@@ -1,3 +1,5 @@
+[[twbot2.rb README(English)]] > Twbot2.rb references (constructors and program running)
+
 # Constructors
 
 ## Twbot.create(config_file, log_file = nil, list = '', keep_config = false, test = false)
@@ -51,3 +53,5 @@ The returned values (must be an array) are stored as tweets into the configurati
 * A hash: Regarded as an HTTP request for the Twitter REST API "[statuses/update](https://dev.twitter.com/docs/api/1.1/post/statuses/update)". For example, returning `[{:status => "TEST", :in_reply_to_status_id => 12345}, {:status => "FOO", :in_reply_to_status_id => 67890}]` in the block is equivalent to returning `[ ["TEST", 12345], ["FOO", 67890] ]`
 
 In the given block, some special variables are available. See "Special variables to write user-defined programs" section.
+
+In old bot style (also available in twbot2 v0.20 or before), you may define the behavior by inheriting `Twbot` class and override the method `load_data`. See sample scripts.
