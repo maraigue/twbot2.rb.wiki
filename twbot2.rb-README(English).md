@@ -80,15 +80,15 @@ Then try again "post" mode. A tweet will be appear in Twitter.
 
 ## Reference
 
-*   [[Constructors|Twbot2.rb references - constructors and program running]]
+*   [[Constructors|Twbot2.rb references (constructors and program running)]]
     *   `Twbot.create` - Creates an instance of Twbot
     *   `Twbot.new` - Creates an instance of Twbot and run an action
-*   [[Running bot program|Twbot2.rb references - constructors and program running]]
+*   [[Running bot program|Twbot2.rb references (constructors and program running)]]
     *   `Twbot#cui_menu` - Generates a CUI menu for program running
     *   `Twbot#run{ ... }` - Runs the specified block
     *   `Twbot#load_tweet{ ... }` - Runs the specified block returning a list of tweets
     *   `Twbot#post_tweet` - Post a tweet loaded in `Twbot#load_tweet`
-*   [[Variables to write bot definitions|Twbot2.rb references - bot information]]
+*   [[Variables to write bot definitions|Twbot2.rb references (bot information)]]
     *   `@config` - Contents in the configuration file
     *   `@logmsg` - Log message to be stored in log file
     *   `@list` - List name of tweets
