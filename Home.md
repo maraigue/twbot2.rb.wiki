@@ -7,3 +7,5 @@
 
 Since version 0.21, Twitter API v1.1 is used.
 
+Most code written for library version 0.20 works without modification with the library version 0.21.
+
