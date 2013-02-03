@@ -7,5 +7,8 @@
 
 Since version 0.21, Twitter API v1.1 is used.
 
-Most code written for library version 0.20 works without modification with the library version 0.21.
+Codes written for twbot2.rb version 0.20 works without modification with twbot2.rb version 0.21, probably.
 
+バージョン0.21より、Twitter API v1.1を利用するようになりました。
+
+twbot2.rb バージョン0.20向けのプログラムをそのまま、twbot2.rb バージョン0.21で使っても動きます。たぶん。
