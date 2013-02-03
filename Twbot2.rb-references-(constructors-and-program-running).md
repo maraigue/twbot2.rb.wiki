@@ -24,7 +24,8 @@ Generates a CUI menu for the followings:
 * Running given program in the block (`{ ... }` part) to generate tweets
 * Just running given program in the block
 * Posting tweets stored in the configuration file
-See the example above.
+
+See the [[example program|twbot2.rb README(English)]] for typical behaviors.
 
 The method assumes the script is executed with one or more mode strings. The modes are as follows:
 * init: Initializes the configuration file by an authenticated user. (Browser needed)
