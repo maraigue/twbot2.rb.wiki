@@ -1,3 +1,5 @@
+[[twbot2.rb README(English)]] > Twbot2.rb references (bot information)
+
 # Variables for writing bot definitions
 
 ## @config
