@@ -88,11 +88,11 @@ Then try again "post" mode. A tweet will be appear in Twitter.
     *   `Twbot#run{ ... }` - Runs the specified block
     *   `Twbot#load_tweet{ ... }` - Runs the specified block returning a list of tweets
     *   `Twbot#post_tweet` - Post a tweet loaded in `Twbot#load_tweet`
-*   [[Variables to write bot definitions|Twbot2.rb references (bot information)]]
+*   [[Variables for writing bot definitions|Twbot2.rb references (bot information)]]
     *   `@config` - Contents in the configuration file
     *   `@logmsg` - Log message to be stored in log file
     *   `@list` - List name of tweets
-*   Methods and variables to write bot definitions
+*   [[Methods for writing bot definitions|Twbot2.rb references (bot information)]]
     *   `Twbot#user_registered?` - Examines whether specified user is registered in the configuration file
     *   `Twbot#auth_http` - Retrieves OAuth-authenticated HTTP accessor
     *   `Twbot#get_followers`, `Twbot#get_followers_ids` - Retrieves followers
