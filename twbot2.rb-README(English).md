@@ -81,26 +81,26 @@ Then try again "post" mode. A tweet will be appear in Twitter.
 ## Reference
 
 *   [[Constructors|Twbot2.rb references (constructors and program running)]]
-    *   `Twbot.create` - Creates an instance of Twbot
-    *   `Twbot.new` - Creates an instance of Twbot and run an action
+    *   `TwBot.create` - Creates an instance of Twbot
+    *   `TwBot.new` - Creates an instance of Twbot and run an action
 *   [[Running bot program|Twbot2.rb references (constructors and program running)]]
-    *   `Twbot#cui_menu` - Generates a CUI menu for program running
-    *   `Twbot#run{ ... }` - Runs the specified block
-    *   `Twbot#load_tweet{ ... }` - Runs the specified block returning a list of tweets
-    *   `Twbot#post_tweet` - Post a tweet loaded in `Twbot#load_tweet`
+    *   `TwBot#cui_menu` - Generates a CUI menu for program running
+    *   `TwBot#run{ ... }` - Runs the specified block
+    *   `TwBot#load_tweet{ ... }` - Runs the specified block returning a list of tweets
+    *   `TwBot#post_tweet` - Post a tweet loaded in `Twbot#load_tweet`
 *   [[Variables for writing bot definitions|Twbot2.rb references (bot information)]]
     *   `@config` - Contents in the configuration file
     *   `@logmsg` - Log message to be stored in log file
     *   `@list` - List name of tweets
 *   [[Methods for writing bot definitions|Twbot2.rb references (bot information)]]
-    *   `Twbot#user_registered?` - Examines whether specified user is registered in the configuration file
-    *   `Twbot#auth_http` - Retrieves OAuth-authenticated HTTP accessor
-    *   `Twbot#get_followers`, `Twbot#get_followers_ids` - Retrieves followers
-    *   `Twbot#get_friends`, `Twbot#get_friends_ids` - Retrieves friends
-    *   `Twbot#follow_by_screen_name`, `Twbot#follow_by_user_id` - follows a user
-    *   `Twbot#unfollow_by_screen_name`, `Twbot#unfollow_by_user_id` - follows a user
-    *   `Twbot#following_status` - Retrieves whether the authenticated user follows/is followed by another user
+    *   `TwBot#user_registered?` - Examines whether specified user is registered in the configuration file
+    *   `TwBot#auth_http` - Retrieves OAuth-authenticated HTTP accessor
+    *   `TwBot#get_followers`, `Twbot#get_followers_ids` - Retrieves followers
+    *   `TwBot#get_friends`, `Twbot#get_friends_ids` - Retrieves friends
+    *   `TwBot#follow_by_screen_name`, `Twbot#follow_by_user_id` - follows a user
+    *   `TwBot#unfollow_by_screen_name`, `Twbot#unfollow_by_user_id` - follows a user
+    *   `TwBot#following_status` - Retrieves whether the authenticated user follows/is followed by another user
 *   [[Utilities|Twbot2.rb references (utilities)]]
-    *   `Twbot.remove_reply` - Removes replying format from a text ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
-    *   `Twbot.user_details` - Retrieves detailed user information from a list of user IDs
-    *   `Twbot.truncate_to_length` - Truncates the end of the string if it is longer than specified length
+    *   `TwBot.remove_reply` - Removes replying format from a text ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
+    *   `TwBot.user_details` - Retrieves detailed user information from a list of user IDs
+    *   `TwBot.truncate_to_length` - Truncates the end of the string if it is longer than specified length
