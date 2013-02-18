@@ -5,12 +5,12 @@
 ## @config
 
 The variable stores all contents in the configuration file as a `Hash`.  
-You can store data used by user-defined programs kept for future program running, mainly in the block of `Twbot#cui_menu`, `Twbot#load_tweet` and `Twbot#run`. (See [[sample codes|twbot2.rb README(English)]].)  
+You can store data used by user-defined programs kept for future program running, mainly in the block of `TwBot#cui_menu`, `TwBot#load_tweet` and `TwBot#run`. (See [[sample codes|twbot2.rb README(English)]].)  
 Note that the change on the variable is NOT stored in the configuration file when the blocks given to the methods above ends with an exception.
 
 You should not include slashes (`/`) in user-defined Hash keys since they are reserved for the library.  
 There are some examples of keys used in the library:
-*   `@config["login/"]`: Default user of posting tweets and retrieved by `Twbot#auth_http`.
+*   `@config["login/"]`: Default user of posting tweets and retrieved by `TwBot#auth_http`.
 *   `@config["data/"]`: Default list storing tweets to be posted.
 *   `@config["users/USERNAME"]`: OAuth token for USERNAME.
 
@@ -27,17 +27,17 @@ You can output a log message by changing or appending to the value.
 
 ## @list
 
-Stores the key of @config representing the tweet list, including the list name (see `[[Twbot.create|Twbot2.rb references (constructors and program running)]]` section for details).
+Stores the key of @config representing the tweet list, including the list name (see `[[TwBot.create|Twbot2.rb references (constructors and program running)]]` section for details).
 	
-Thus, `@config[@list]` represents the list of tweets to be tweeted in the next "post" mode (see `[[Twbot#cui_menu|Twbot2.rb references (constructors and program running)]]` section).
+Thus, `@config[@list]` represents the list of tweets to be tweeted in the next "post" mode (see `[[TwBot#cui_menu|Twbot2.rb references (constructors and program running)]]` section).
 
 # Methods for writing bot definitions
 
-## Twbot#user_registered?(user)
+## TwBot#user_registered?(user)
 
 Examines whether specified `user` is registered in the configuration file.
 
-## Twbot#auth_http(user = @config["login/"])
+## TwBot#auth_http(user = @config["login/"])
 
 Retrieves OAuth-authenticated HTTP accessor.  
 
@@ -49,7 +49,7 @@ Retrieves OAuth-authenticated HTTP accessor.
 
 The returned object is an instance of `OAuth::AccessToken` defined in [[Ruby OAuth GEM|http://oauth.rubyforge.org/]]. See details for the page.
 
-## Twbot#get_followers(auth = auth_http())
+## TwBot#get_followers(auth = auth_http())
 
 Retrieves followers of the authenticated user `auth`.
 
@@ -65,37 +65,37 @@ The result is returned by a Hash of following format:
 
 If too many errors occurs during retrieving the followers, `nil` will be stored for the keys `:result` and `:id` are both, while partial results will be stored for the keys `:gained_result` and `:gained_id`.
 
-## Twbot#get_followers_ids(auth = auth_http())
+## TwBot#get_followers_ids(auth = auth_http())
 
-The same as `Twbot#get_followers`, however, only ID numbers are obtained.
+The same as `TwBot#get_followers`, however, only ID numbers are obtained.
 
-The method is prepared since `get_followers` can retrieve at most 1,500 users in an hour for each authenticated user (maximum 15 API call in an hour, 100 users per API call). If you would like to retrieve more than 1,500 followers, first use this function, then convert it with `[[Twbot.user_details|Twbot2.rb references (utilities)]]` when needed.
+The method is prepared since `get_followers` can retrieve at most 1,500 users in an hour for each authenticated user (maximum 15 API call in an hour, 100 users per API call). If you would like to retrieve more than 1,500 followers, first use this function, then convert it with `[[TwBot.user_details|Twbot2.rb references (utilities)]]` when needed.
 
-## Twbot#get_friends(auth = auth_http())
+## TwBot#get_friends(auth = auth_http())
 
-The same as `Twbot#get_followers` except for retrieving the users the authenticated user follows.
+The same as `TwBot#get_followers` except for retrieving the users the authenticated user follows.
 
-## Twbot#get_friends_ids(auth = auth_http())
+## TwBot#get_friends_ids(auth = auth_http())
 
-The same as `Twbot#get_followers_ids` except for retrieving the users the authenticated user follows.
+The same as `TwBot#get_followers_ids` except for retrieving the users the authenticated user follows.
 
-## Twbot#follow_by_screen_name(target_user, auth = auth_http())
+## TwBot#follow_by_screen_name(target_user, auth = auth_http())
 
 Let the authenticated user `auth` follow the `target_user`. `target_user` should be a screen name.
 
-## Twbot#follow_by_user_id(target_user, auth = auth_http())
+## TwBot#follow_by_user_id(target_user, auth = auth_http())
 
 Let the authenticated user `auth` follow the `target_user`. `target_user` should be a numeric user ID.
 
-## Twbot#follow_by_screen_name(target_user, auth = auth_http())
+## TwBot#follow_by_screen_name(target_user, auth = auth_http())
 
 Let the authenticated user `auth` unfollow the `target_user`. `target_user` should be a screen name.
 
-## Twbot#follow_by_user_id(target_user, auth = auth_http())
+## TwBot#follow_by_user_id(target_user, auth = auth_http())
 
 Let the authenticated user `auth` unfollow the `target_user`. `target_user` should be a numeric user ID.
 
-## Twbot#following_status(target_user, auth = auth_http())
+## TwBot#following_status(target_user, auth = auth_http())
 
 Retrieves whether the authenticated user follows/is followed by another user `target_user`.
 
