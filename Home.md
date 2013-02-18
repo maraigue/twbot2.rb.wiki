@@ -1,6 +1,6 @@
 # Outlines and references
 
--   [[twbot2.rb README(English)]] - Under construction
+-   [[twbot2.rb README(English)]]
 -   twbot2.rb README(日本語) - 準備中
 
 # Release information (English)
