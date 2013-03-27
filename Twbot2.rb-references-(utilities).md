@@ -4,8 +4,10 @@
 
 ## TwBot.set_consumer(key, secret, site = 'https://api.twitter.com')
 
-Replaces a consumer token used by TwBot2.rb.
+Replaces a consumer token used by TwBot2.rb with [a new token you registered in Twitter](https://dev.twitter.com/apps).
 By default, a consumer token for TwBot2.rb is used.
+
+    TwBot.set_consumer("1234567890", "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
 
 ## TwBot.remove_reply(str)
 
