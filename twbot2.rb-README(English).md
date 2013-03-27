@@ -101,6 +101,7 @@ Then try again "post" mode. A tweet will be appear in Twitter.
     *   `TwBot#unfollow_by_screen_name`, `TwBot#unfollow_by_user_id` - follows a user
     *   `TwBot#following_status` - Retrieves whether the authenticated user follows/is followed by another user
 *   [[Utilities|Twbot2.rb references (utilities)]]
+    *   `TwBot.set_consumer` - Set a consumer token
     *   `TwBot.remove_reply` - Removes replying format from a text ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
     *   `TwBot.user_details` - Retrieves detailed user information from a list of user IDs
     *   `TwBot.truncate_to_length` - Truncates the end of the string if it is longer than specified length
