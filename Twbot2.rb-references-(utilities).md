@@ -2,6 +2,11 @@
 
 # Utilities
 
+## TwBot.set_consumer(key, secret, site = 'https://api.twitter.com')
+
+Replaces a consumer token used by TwBot2.rb.
+By default, a consumer token for TwBot2.rb is used.
+
 ## TwBot.remove_reply(str)
 
 Separates reply string ("@USERNAME") into "@ USERNAME" in `str` to avoid unintended replies.  
