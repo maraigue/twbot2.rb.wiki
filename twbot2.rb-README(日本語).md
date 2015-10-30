@@ -101,15 +101,15 @@ botにツイートさせたい内容を、以下に示す形で記述します�
     *   `@logmsg` - ログファイルに書き込みたい内容をここに指定する
     *   `@list` - 保存されたツイートのリスト名
 *   [[bot定義を記述するのに利用するメソッド|Twbot2.rb references (bot information)]]
-    *   `TwBot#user_registered?` - Examines whether specified user is registered in the configuration file
-    *   `TwBot#auth_http` - Retrieves OAuth-authenticated HTTP accessor
-    *   `TwBot#get_followers`, `TwBot#get_followers_ids` - Retrieves followers
-    *   `TwBot#get_friends`, `TwBot#get_friends_ids` - Retrieves friends
-    *   `TwBot#follow_by_screen_name`, `TwBot#follow_by_user_id` - follows a user
-    *   `TwBot#unfollow_by_screen_name`, `TwBot#unfollow_by_user_id` - follows a user
-    *   `TwBot#following_status` - Retrieves whether the authenticated user follows/is followed by another user
+    *   `TwBot#user_registered?` - 指定されたユーザが設定ファイルに登録されているか調べる
+    *   `TwBot#auth_http` - OAuthで認証されたHTTPアクセス用インスタンスを取得する
+    *   `TwBot#get_followers`, `TwBot#get_followers_ids` - フォローされているユーザを取得する
+    *   `TwBot#get_friends`, `TwBot#get_friends_ids` - フォローしているユーザを取得する
+    *   `TwBot#follow_by_screen_name`, `TwBot#follow_by_user_id` - ユーザをフォローする
+    *   `TwBot#unfollow_by_screen_name`, `TwBot#unfollow_by_user_id` - ユーザのフォローを外す
+    *   `TwBot#following_status` - ユーザのフォロー関係を取得する
 *   [[ユーティリティ|Twbot2.rb references (utilities)]]
-    *   `TwBot.set_consumer` - Set a consumer token
-    *   `TwBot.remove_reply` - Removes replying format from a text ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
-    *   `TwBot.user_details` - Retrieves detailed user information from a list of user IDs
-    *   `TwBot.truncate_to_length` - Truncates the end of the string if it is longer than specified length
+    *   `TwBot.set_consumer` - コンシューマトークンを設定する
+    *   `TwBot.remove_reply` - 返信にならないようにテキストを変形する ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
+    *   `TwBot.user_details` - ユーザIDからユーザの詳細情報を取得する
+    *   `TwBot.truncate_to_length` - 文字列が一定の文字数以上であった場合に切り落とす
