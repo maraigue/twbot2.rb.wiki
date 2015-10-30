@@ -86,19 +86,21 @@ botにツイートさせたい内容を、以下に示す形で記述します�
 
 ## リファレンス
 
-*   [[Constructors|Twbot2.rb references (constructors and program running)]]
-    *   `TwBot.create` - Creates an instance of TwBot
-    *   `TwBot.new` - Creates an instance of TwBot and run an action
-*   [[Running bot program|Twbot2.rb references (constructors and program running)]]
-    *   `TwBot#cui_menu` - Generates a CUI menu for program running
-    *   `TwBot#run{ ... }` - Runs the specified block
-    *   `TwBot#load_tweet{ ... }` - Runs the specified block returning a list of tweets
-    *   `TwBot#post_tweet` - Post a tweet loaded in `TwBot#load_tweet`
-*   [[Variables for writing bot definitions|Twbot2.rb references (bot information)]]
-    *   `@config` - Contents in the configuration file
-    *   `@logmsg` - Log message to be stored in log file
-    *   `@list` - List name of tweets
-*   [[Methods for writing bot definitions|Twbot2.rb references (bot information)]]
+※リンク先はまだ英語のままです。
+
+*   [[コンストラクタ|Twbot2.rb references (constructors and program running)]]
+    *   `TwBot.create` - TwBotのインスタンスを生成
+    *   `TwBot.new` - TwBotのインスタンスを生成し実行する
+*   [[botプログラムの実行|Twbot2.rb references (constructors and program running)]]
+    *   `TwBot#cui_menu` - プログラムを動かすためのCUIを提供する
+    *   `TwBot#run{ ... }` - 指定されたブロックを実行する
+    *   `TwBot#load_tweet{ ... }` - 指定されたブロックを実行し、返り値をツイートととして保存する
+    *   `TwBot#post_tweet` - `TwBot#load_tweet`で保存したツイートをTwitterに投稿する
+*   [[bot定義を記述するのに利用する変数|Twbot2.rb references (bot information)]]
+    *   `@config` - 設定ファイルに書き込まれた内容
+    *   `@logmsg` - ログファイルに書き込みたい内容をここに指定する
+    *   `@list` - 保存されたツイートのリスト名
+*   [[bot定義を記述するのに利用するメソッド|Twbot2.rb references (bot information)]]
     *   `TwBot#user_registered?` - Examines whether specified user is registered in the configuration file
     *   `TwBot#auth_http` - Retrieves OAuth-authenticated HTTP accessor
     *   `TwBot#get_followers`, `TwBot#get_followers_ids` - Retrieves followers
@@ -106,7 +108,7 @@ botにツイートさせたい内容を、以下に示す形で記述します�
     *   `TwBot#follow_by_screen_name`, `TwBot#follow_by_user_id` - follows a user
     *   `TwBot#unfollow_by_screen_name`, `TwBot#unfollow_by_user_id` - follows a user
     *   `TwBot#following_status` - Retrieves whether the authenticated user follows/is followed by another user
-*   [[Utilities|Twbot2.rb references (utilities)]]
+*   [[ユーティリティ|Twbot2.rb references (utilities)]]
     *   `TwBot.set_consumer` - Set a consumer token
     *   `TwBot.remove_reply` - Removes replying format from a text ("Hi, @h_hiro_" -> "Hi, @ h_hiro_")
     *   `TwBot.user_details` - Retrieves detailed user information from a list of user IDs
