@@ -4,6 +4,23 @@
 
 バージョン0.21より、twbot2.rbを単にOAuthのトークン管理のために利用する、すなわちTwitterのbot以外のTwitter用プログラムとしても利用しやすいよう作り直しました。
 
+## インストール
+
+    gem install json    # needed in Ruby 1.8 or before
+    gem install oauth
+    gem install devnull
+
+その後、twbot2.rbをダウンロードし、ボットのプログラムと同じディレクトリに置きます。
+
+### バージョン0.23以降で必要なこと
+
+バージョン0.22までは、twbot2.rbのアプリケーションキー・シークレット（アプリケーション単位で割り当てられる、Twitter APIにアクセスする際に用いる文字列）をデフォルトで指定していました。バージョン0.23ではこれをデフォルトで指定するのをやめました。これはTwitterが2018年9月10日より、アプリケーション単位のツイート数制限を設けるためです。（参照：[New developer requirements to protect our platform (Twitterの開発者向けブログ)](https://blog.twitter.com/developer/en_us/topics/tools/2018/new-developer-requirements-to-protect-our-platform.html)）
+
+1.  まず[Twitterにアプリケーションの登録を行います](https://apps.twitter.com/)。すると、"Consumer Key"と"Consumer Secret"を取得できます。
+2.  twbot2.rbを開き、`set_consumer("", "")`というコードにkeyとsecretを指定します。
+
+なお、単に試したい場合は、アプリケーションの登録を行う代わりに、コメントに書かれたコードを利用してください。
+
 ## 例
 
 botにツイートさせたい内容を、以下に示す形で記述します。
